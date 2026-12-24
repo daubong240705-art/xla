@@ -1,0 +1,193 @@
+﻿Mã bài,Nội dung kiểm tra,Các cách đối chiếu,Kết quả
+4.1 Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.1 Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.1,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+4.1b,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.2 Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.2 Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.2,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+4.2b,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.3a Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.3a Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.3a,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+4.3b Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.3b Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.3b,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+4.4a Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.4a Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.4a,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+4.4b Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.4b Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+4.4b,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+D3.4 Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+D3.4 Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+D3.4,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+D5.4a,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+D5.4b,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+D5.4b,I3 = 9*I3/9,cong thuc / OpenCV blur,KHOP
+D4.3,loc min/max lap bien,cua so 3x3 / SciPy ndimage,KHOP
+D4.3,min <= X <= max,tinh chat,KHOP
+D5.3,loc min/max lap bien,cua so 3x3 / SciPy ndimage,KHOP
+D5.3,min <= X <= max,tinh chat,KHOP
+P5,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+P6,trung vi 3x3 them 0,sap xep / SciPy median_filter,KHOP
+P4,k gan nhat khong phu thuoc cach chon khi bang khoang cach,hai cach pha hoa,KHOP
+3.1,tong tan suat = 36,dem / np.bincount,KHOP
+3.1,h' dem truc tiep tren anh bien doi,gop muc / dem lai anh,KHOP
+3.2,h' dem truc tiep tren anh bien doi,gop muc / dem lai anh,KHOP
+3.3,lam tron W=3,cong thuc / np.convolve,KHOP
+3.3,lam tron W=5,cong thuc / np.convolve,KHOP
+3.4,tong tan suat = 36,dem / np.bincount,KHOP
+3.4,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+3.4,histogram anh ket qua,anh xa / dem lai,KHOP
+3.5,tong tan suat = 36,dem / np.bincount,KHOP
+3.5,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+3.5,histogram anh ket qua,anh xa / dem lai,KHOP
+D6.3,tong tan suat = 36,dem / np.bincount,KHOP
+D6.3,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+D6.3,histogram anh ket qua,anh xa / dem lai,KHOP
+D3.2,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+D3.2tb,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+D3.2,anh xa CDF giong nhau voi n=4000 va n=4096,hai cach hieu de,KHOP
+P3,tong tan suat = 20,dem / np.bincount,KHOP
+3.6,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+3.6,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+3.6,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+3.7,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+3.7,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+3.7,tong u = tong I - tong e truyen,bao toan nang luong theo dong,KHOP
+4.5,tong tan suat = 48,dem / np.bincount,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+4.5,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+4.5,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+4.6,tong tan suat = 48,dem / np.bincount,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+4.6,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+4.6,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+D2.3,tong tan suat = 48,dem / np.bincount,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+D2.3,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+D2.3,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+D4.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+D4.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+D4.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+D4.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+D4.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+D4.4b,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+D6.4b,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+D6.4b,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+4.7a-otsu,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+4.8a-otsu,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+4.8b-otsu,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=3,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=4,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=5,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=6,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=7,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=8,phuong sai giua lop / noi lop,KHOP
+D2.4a-otsu,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+otsu-nhieu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=0,phuong sai giua lop / noi lop,KHOP
+otsu-nhieu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=1,phuong sai giua lop / noi lop,KHOP
+otsu-nhieu,sigma_W^2+sigma_B^2=sigma_T^2 tai g=2,phuong sai giua lop / noi lop,KHOP
+otsu-nhieu,cuc dai sigma_B^2 trung cuc tieu sigma_W^2,hai tieu chuan Otsu,KHOP
+otsu-nhieu,"h=(10,0,0,10) cho 3 nguong bang nhau",vi du,KHOP
+4.7a,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+4.8a,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+D2.4a,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+D4.4a,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+D4.4a-t2,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+D6.4a,"hoi tu: T* = trung binh hai trung binh, tinh lai tu mau",bang / tinh tren tung pixel,KHOP
+4.7b,cum(a-1) < p% <= cum(a),dinh nghia,KHOP
+4.8b,cum(a-1) < p% <= cum(a),dinh nghia,KHOP
+D2.4b,cum(a-1) < p% <= cum(a),dinh nghia,KHOP
+4.7b-98,cum(a-1) < p% <= cum(a),dinh nghia,KHOP
+3.10,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+3.10,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+3.10,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+3.11,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+3.11,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+3.11,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+D1.3,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+D1.3,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+D1.3,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+P1,A-E = A and E^c,hai cong thuc,KHOP
+P1,phep co 3x3,fit / SciPy,KHOP
+P2,lam day vung,lap / SciPy binary_fill_holes,KHOP
+3.8,ma tien to,kiem tung cap,KHOP
+3.8,Kraft = 1,bat dang thuc Kraft,KHOP
+3.8,tong bit toi uu = 94,cay ve tay / heapq,KHOP
+3.8,giai ma ra dung anh,giai ma,KHOP
+3.9,ma tien to,kiem tung cap,KHOP
+3.9,Kraft = 1,bat dang thuc Kraft,KHOP
+3.9,tong bit toi uu = 85,cay ve tay / heapq,KHOP
+3.9,giai ma ra dung anh,giai ma,KHOP
+4.9,giai ma LZW ra dung chuoi goc,ma hoa / giai ma,KHOP
+D1.4,giai ma LZW ra dung chuoi goc,ma hoa / giai ma,KHOP
+4.9,trung ma ngan hang 2-0-3-5-2-1-3-6-3-1-9-4,doi chieu ngan hang,KHOP
+P7,DCT 2x2,T.I.T' / OpenCV dct,KHOP
+BS6,"RGB(200,50,0) -> HSV (15 do; 1; 0,784)",cong thuc / colorsys,KHOP
+BS5,"max-min: ca anh 8; bon goc 1,4,1,0",np.ptp,KHOP
+BS7,"KNN (4,3), k=3 -> B",tinh khoang cach,KHOP
+BS7,KNN doi chieu scikit-learn,scikit-learn,KHOP
+D2.2,vi du K-means tam 2 va 11,tinh tay / scikit-learn,KHOP
+BS2,mo va dong,co roi dan / SciPy binary_opening,KHOP
+BS2,dong,dan roi co / OpenCV,KHOP
+BS1,tam giac: T=6,cong thuc khoang cach / tich co huong,KHOP
+BS3,RLC 3 loat 15 bit; 12 loat 60 bit; giai ma dung,itertools.groupby / giai ma,KHOP
+BS4,Floyd-Steinberg 2x3,day loi di / gom loi ve,KHOP
