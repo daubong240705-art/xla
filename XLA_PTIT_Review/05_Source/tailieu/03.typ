@@ -48,5 +48,5 @@
  [Dùng viền 0 cho bộ lọc min khi đề yêu cầu lặp biên: cả viền sẽ sai thành 0.])
 #tomtat([#ct[$ (I * H)(i,j) = sum_(a,b) H(a,b) I(i+a,j+b); quad G = sqrt(I_x^2+I_y^2) "hoặc" |I_x|+|I_y| $ Laplace 4: $4 I - sum_4$; Laplace 8: $9 I - sum_9$; trung vị $3 times 3$: phần tử thứ 5; min/max.]],
  [Quy ước → viền → 3 phép tính mẫu → ma trận → kết hợp → nhận xét. Bài 4 điểm nên gọn trong 28 phút.],
- [A (Sobel, Laplace), C (min/max), B.], [Đề 3 câu 4; Đề 5 câu 4; Đề 4 câu 3; Đề 5 câu 3; ngân hàng 4.1–4.4.],
+ [A (Sobel, Laplace), C (min/max), B.], [Đề 3 câu 4; Đề 5 câu 4; Đề 4 câu 3; Đề 5 câu 3; ngân hàng 4.1–4.4. Đề 2025–2026: Laplace làm sắc nét (Đề 1 câu 4), Sobel (Đề 5, 8 câu 4), min–max (Đề 4 câu 3), trung bình–trung vị (Đề 6 câu 3).],
  ([Đã ghi quy ước biên và cách đặt mặt nạ.], [Vùng phẳng cho 0; đối xứng đúng dấu.], [Có trả lời “đã là ảnh biên chưa”.], [Lọc min/max không xuất hiện số 0 lạ.]))

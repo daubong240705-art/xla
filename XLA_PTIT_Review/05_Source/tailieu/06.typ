@@ -34,7 +34,7 @@
  - Sau khi phát mã đặt $w$ rỗng thay vì $w = c$.
  - Lúng túng khi gặp mã chưa có trong từ điển (Đề 1: mã 8 và 12).])
 #dang("Dạng C. Nén JPEG trên khối nhỏ",
- [Có “DCT”, ma trận lượng tử $Q$, bảng mã DC/AC. Chưa xuất hiện trong 6 đề 2024 nhưng có bài mẫu trong ngân hàng.],
+ [Có “DCT”, ma trận lượng tử $Q$, bảng mã DC/AC. Chưa xuất hiện trong 14 đề đã có nhưng có bài mẫu trong ngân hàng.],
  [#ct[$ F = T I T'; quad F_Q = "round"(F\/Q); quad "Diff" = "DC"_i - "DC"_(i-1) $ DC: mã loại + bit biên độ. #h(1em) AC: mã (run/cat) + bit biên độ. #h(1em) Kết thúc: EOB. \ Bit biên độ: số dương viết nhị phân; số âm lấy bù 1 của trị tuyệt đối.]],
  [DCT → lượng tử → zigzag → DC → AC → EOB.],
  [#hopthi[$F = […]$; $F_Q = […]$; zigzag: …; Diff = … (loại …): …; AC: (…/…) …; EOB.]],
@@ -44,5 +44,5 @@
  [Lấy bit biên độ của số âm như số dương; quên EOB; không ghi cách làm tròn.])
 #tomtat([#ct[Huffman: gộp hai nút nhỏ nhất; số bit $= sum n_i l_i$. #h(1em) LZW: thêm $w c$ mỗi lần phát mã; giải mã đặc biệt $e = w + w[0]$. \ JPEG: chỉ lượng tử hoá (và lấy mẫu giảm màu) gây mất mát.]],
  [Huffman: đếm – cây – mã – bit – tỉ số. LZW: chuỗi – bảng mã – dãy mã – bảng giải – kết luận. Mục tiêu 28 phút cho câu 4 điểm.],
- [B (LZW), A (Huffman), C.], [Đề 1 câu 4; Đề 4 câu 2; ngân hàng 4.9, 3.8, 3.9.],
+ [B (LZW), A (Huffman), C.], [Đề 1 câu 4; Đề 4 câu 2; ngân hàng 4.9, 3.8, 3.9. Đề 2025–2026: Huffman (Đề 1, 3, 8 câu 3), LZW (Đề 4, 7 câu 4), RLC (Đề 5 câu 2).],
  ([Tổng tần số bằng số khối.], [Giải mã ra đúng chuỗi ban đầu.], [Đã nêu ý tưởng, hạn chế, khắc phục của LZW.], [Ghi tỉ số nén theo đúng chiều trước/sau.]))

@@ -12,6 +12,15 @@ de4.typ 02_Giai_de_thi/De_04_Loi_giai_tu_luan.pdf
 de5.typ 02_Giai_de_thi/De_05_Loi_giai_tu_luan.pdf
 de6.typ 02_Giai_de_thi/De_06_Loi_giai_tu_luan.pdf
 detonghop.typ 02_Giai_de_thi/Tong_hop_loi_giai_6_de.pdf
+nam2025_1.typ 02_Giai_de_thi/De_2025_01_Loi_giai_tu_luan.pdf
+nam2025_2.typ 02_Giai_de_thi/De_2025_02_Loi_giai_tu_luan.pdf
+nam2025_3.typ 02_Giai_de_thi/De_2025_03_Loi_giai_tu_luan.pdf
+nam2025_4.typ 02_Giai_de_thi/De_2025_04_Loi_giai_tu_luan.pdf
+nam2025_5.typ 02_Giai_de_thi/De_2025_05_Loi_giai_tu_luan.pdf
+nam2025_6.typ 02_Giai_de_thi/De_2025_06_Loi_giai_tu_luan.pdf
+nam2025_7.typ 02_Giai_de_thi/De_2025_07_Loi_giai_tu_luan.pdf
+nam2025_8.typ 02_Giai_de_thi/De_2025_08_Loi_giai_tu_luan.pdf
+nam2025_tonghop.typ 02_Giai_de_thi/Tong_hop_loi_giai_8_de_2025.pdf
 phantichde.typ 00_Ke_hoach_on_tap/Phan_tich_de_thi.pdf
 kehoach.typ 00_Ke_hoach_on_tap/Ke_hoach_on_tap_1_3_7_ngay.pdf
 congthuc.typ 03_Tong_hop_kien_thuc/Tong_hop_cong_thuc.pdf

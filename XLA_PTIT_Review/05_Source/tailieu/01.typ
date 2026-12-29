@@ -1,6 +1,6 @@
 #import "khung.typ": *
 #show: tailieu.with(tieude: "Lý thuyết Xử lý ảnh", phu: [Chuyên đề 1. #CD], sau: 3)
-Tài liệu gồm 28 câu lý thuyết của ngân hàng và 10 câu lý thuyết trong đề thi. Mỗi câu có bản *lời giải chi tiết* để hiểu và bản *viết khi thi* để học thuộc. Số trang ghi trong “Nguồn” là số trang PDF của tệp gốc. Hai câu lý thuyết gắn với kỹ thuật tính (Đề 5 câu 2 về Otsu, Đề 4 câu 2 về Huffman) nằm ở tài liệu 04 và 06.
+Tài liệu gồm 28 câu lý thuyết của ngân hàng và 10 câu lý thuyết trong 6 đề 2024–2025 (câu lý thuyết của 8 đề 2025–2026 nằm trong lời giải từng đề). Mỗi câu có bản *lời giải chi tiết* để hiểu và bản *viết khi thi* để học thuộc. Số trang ghi trong “Nguồn” là số trang PDF của tệp gốc. Hai câu lý thuyết gắn với kỹ thuật tính (Đề 5 câu 2 về Otsu, Đề 4 câu 2 về Huffman) nằm ở tài liệu 04 và 06.
 
 #let lt(..x) = x.pos()
 #let mauc = [#hopthi[*Khái niệm*: … là … \ *Nguyên lý / đặc điểm*: (1) …; (2) …; (3) … \ *So sánh / trường hợp dùng*: … dùng khi …; … dùng khi … \ *Ví dụ*: …]]
@@ -74,7 +74,7 @@ Tài liệu gồm 28 câu lý thuyết của ngân hàng và 10 câu lý thuyế
  [RLC phình khi độ dài loạt trung bình nhỏ hơn số đơn vị dùng để lưu một loạt.],
  [Nói DCT là bước làm mất thông tin.])
 #dang("Dạng H. Đạo đức và pháp lý khi dùng ảnh (câu 1 điểm, CLO2)",
- [Luôn là *Câu 1* trong cả 6 đề. Từ khoá: đạo đức, pháp lý, quyền riêng tư, deepfake, ảnh trên Internet.],
+ [Luôn là *Câu 1* trong cả 14 đề. Từ khoá: đạo đức, pháp lý, quyền riêng tư, deepfake, ảnh trên Internet.],
  [Khung chung cho mọi biến thể: *đồng ý – đúng mục đích – minh bạch – bảo mật – công bằng – bản quyền*.
  - Điều 32 Bộ luật Dân sự 2015: sử dụng hình ảnh cá nhân phải được đồng ý, trừ ngoại lệ vì lợi ích công cộng, hoạt động công cộng.
  - Hình ảnh cá nhân và đặc điểm sinh trắc học là dữ liệu cá nhân, được pháp luật bảo vệ.
@@ -90,5 +90,5 @@ Tài liệu gồm 28 câu lý thuyết của ngân hàng và 10 câu lý thuyế
  + Mỗi động từ trả lời một đoạn 2–4 dòng, có in đậm từ khoá.
  + Kết thúc bằng một ví dụ ngắn hoặc bảng so sánh.],
  [A (màu, tổng quan), D (biên, Canny), F (K-means, KNN), H (đạo đức).],
- [Đã xuất hiện trong đề 2024: phối màu (Đề 1), K-means/KNN (Đề 2), các giai đoạn xử lý ảnh (Đề 3), Canny (Đề 6), đạo đức – pháp lý (cả 6 đề).],
+ [Đề 2024–2025: phối màu (Đề 1), K-means/KNN (Đề 2), các giai đoạn xử lý ảnh (Đề 3), Canny (Đề 6). Đề 2025–2026 lấy gần như nguyên văn các câu 1.5, 2.5, 2.6, 2.8, 2.13, 2.15. Đạo đức – pháp lý có trong cả 14 đề.],
  ([Nói được khác nhau giữa phối cộng và phối trừ trong 1 phút.], [Viết được 5 bước Canny và lý do chọn bước quan trọng nhất.], [Viết được các bước K-means và ý tưởng KNN.], [Vẽ được sơ đồ 6 giai đoạn, mỗi giai đoạn một định nghĩa, một chức năng.], [Có sẵn một tình huống đạo đức đã phân tích.]))

@@ -51,5 +51,5 @@
  [Nhân với $L$ thay vì $L-1$; quên gộp tần suất của các mức có cùng $s_k$.])
 #tomtat([#ct[$ sum h = m n; quad TB = (m n)/L_"mới"; quad f(g) = max{0, "round"(t(g)\/TB) - 1}; quad s_k = "round"((L-1) t_k\/n) $ $ h_"smooth" (g) = 1/W sum h(g+w) $]],
  [Đếm $h$ → kiểm tổng → $t$ → chia → làm tròn → ánh xạ → ma trận mới → $h'$ → nhận xét lý tưởng. Mục tiêu: dưới 15 phút.],
- [C (cân bằng theo TB), D (theo CDF), A, B.], [Đề 6 câu 3; Đề 3 câu 2; ngân hàng 3.4, 3.5.],
+ [C (cân bằng theo TB), D (theo CDF), A, B.], [Đề 6 câu 3; Đề 3 câu 2; ngân hàng 3.4, 3.5. Đề 2025–2026: Đề 7 câu 3.],
  ([Tổng $h$ bằng số điểm ảnh.], [Đã ghi công thức và cách làm tròn.], [Có nhận xét khi dữ kiện đề không khớp.], [Đã trả lời câu “lý tưởng” kèm bảng $h'$.]))

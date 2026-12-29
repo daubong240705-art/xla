@@ -31,5 +31,5 @@
  [Quên giao với $A^c$ nên vùng tràn ra ngoài; hợp nhầm điểm không thuộc $X_k$ lẫn $A$ (lỗi ở tr.69).])
 #tomtat([#ct[Co: $B_p subset.eq X$. #h(1em) Dãn: $B_p inter X != emptyset$. #h(1em) Mở $= (X minus.o B) plus.o B$. #h(1em) Đóng $= (X plus.o B) minus.o B$. \ $beta(A) = A - (A minus.o B)$. #h(1em) $X_k = (X_(k-1) plus.o S) inter A^c$.]],
  [Quy ước → toạ độ của $B$ → 3 điểm mẫu → hai ma trận → kiểm $X_1 subset.eq X subset.eq X_2$. Khoảng 16–18 phút cho 3 điểm.],
- [A trước, B sau.], [Đề 1 câu 3; ngân hàng 3.10, 3.11.],
+ [A trước, B sau.], [Đề 1 câu 3; ngân hàng 3.10, 3.11. Đề 2025–2026: co, dãn (Đề 2 câu 3), mở, đóng (Đề 3 và Đề 6 câu 4).],
  ([Số 1 của $X_1$ đều nằm trên số 1 của $X$.], [Đã ghi gốc $B$ và quy ước ngoài ảnh.], [Biết nói tác dụng: co loại nhiễu, tách vật dính; dãn lấp lỗ, nối nét.]))

@@ -191,3 +191,74 @@ BS2,dong,dan roi co / OpenCV,KHOP
 BS1,tam giac: T=6,cong thuc khoang cach / tich co huong,KHOP
 BS3,RLC 3 loat 15 bit; 12 loat 60 bit; giai ma dung,itertools.groupby / giai ma,KHOP
 BS4,Floyd-Steinberg 2x3,day loi di / gom loi ve,KHOP
+E1.3,ma tien to,kiem tung cap,KHOP
+E1.3,Kraft = 1,bat dang thuc Kraft,KHOP
+E1.3,tong bit toi uu = 58,cay ve tay / heapq,KHOP
+E1.3,giai ma ra dung anh,giai ma,KHOP
+E3.3,ma tien to,kiem tung cap,KHOP
+E3.3,Kraft = 1,bat dang thuc Kraft,KHOP
+E3.3,tong bit toi uu = 73,cay ve tay / heapq,KHOP
+E3.3,giai ma ra dung anh,giai ma,KHOP
+E8.3,ma tien to,kiem tung cap,KHOP
+E8.3,Kraft = 1,bat dang thuc Kraft,KHOP
+E8.3,tong bit toi uu = 73,cay ve tay / heapq,KHOP
+E8.3,giai ma ra dung anh,giai ma,KHOP
+E1.4,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E1.4,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E1.4,I - I*K = I * [0 -1 0; -1 5 -1; 0 -1 0],hai cach tinh,KHOP
+E2.3,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+E2.3,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+E2.3,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+E3.4,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+E3.4,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+E3.4,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+E3.4,"mo, dong tren khung mo rong","co roi dan, dan roi co / SciPy binary_opening, binary_closing",KHOP
+E3.4,dong tren khung mo rong,dan roi co / OpenCV morphologyEx,KHOP
+E3.4,"mo nam trong X, X nam trong dong; dong khong vuot khung goc",tinh chat,KHOP
+E3.4,doi ngau: dong X = bu cua mo bu X,doi ngau,KHOP
+E3.4,mo tren khung goc = mo tren khung mo rong,hai quy uoc,KHOP
+E6.4,phep co,fit / OpenCV erode / SciPy binary_erosion,KHOP
+E6.4,phep dan kieu 'hit' (khong phan xa),hit / OpenCV dilate,KHOP
+E6.4,phep dan co phan xa,dinh nghia Gonzalez / SciPy binary_dilation,KHOP
+E6.4,"mo, dong tren khung mo rong","co roi dan, dan roi co / SciPy binary_opening, binary_closing",KHOP
+E6.4,dong tren khung mo rong,dan roi co / OpenCV morphologyEx,KHOP
+E6.4,"mo nam trong X, X nam trong dong; dong khong vuot khung goc",tinh chat,KHOP
+E6.4,doi ngau: dong X = bu cua mo bu X,doi ngau,KHOP
+E6.4,mo tren khung goc = mo tren khung mo rong,hai quy uoc,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=10,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=30,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=50,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=70,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=90,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=110,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=130,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=150,phuong sai giua lop / noi lop,KHOP
+E2.4,sigma_W^2+sigma_B^2=sigma_T^2 tai g=170,phuong sai giua lop / noi lop,KHOP
+E2.4,nguong Otsu = 90 va anh nhi phan,bang f(g) / OpenCV THRESH_OTSU,KHOP
+E5.3,"t0=100, lan 1: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E5.3,"t0=90, lan 1: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E5.3,"t0=128, lan 1: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E5.3,"t0=128, lan 2: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E5.3,"t0=64, lan 1: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E5.3,"t0=64, lan 2: hai trung binh",bang h(g) / tinh tren tung pixel,KHOP
+E4.3,loc min/max vien 0,cua so 3x3 / SciPy ndimage,KHOP
+E4.3,min <= X <= max; vien ngoai cua min bang 0,tinh chat,KHOP
+E4.3,max bang OpenCV dilate,OpenCV dilate,KHOP
+E6.3,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E6.3,trung vi 3x3 vien 0,sap xep / SciPy median_filter,KHOP
+E6.3,trung binh = tong/9,tong 9 o / OpenCV blur,KHOP
+E6.3,trung vi ben trong bang anh goc,so sanh,KHOP
+E5.4 Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E5.4 Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E5.4,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+E5.4,I_G = sqrt(Ix^2+Iy^2),cong thuc / OpenCV,KHOP
+E8.4 Ix,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E8.4 Iy,nhan chap (khong xoay mat na),cong thuc / OpenCV filter2D / SciPy correlate2d,KHOP
+E8.4,xoay mat na 180 do chi doi dau,SciPy convolve2d,KHOP
+E8.4,I_G = sqrt(Ix^2+Iy^2),cong thuc / OpenCV,KHOP
+E7.3,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+E7.3tb,"tong h' bao toan, f khong giam, trong [0,L-1]",tinh chat,KHOP
+E4.4,giai ma LZW ra dung chuoi goc,ma hoa / giai ma,KHOP
+E4.4,thay tung ma bang chuoi trong tu dien,tra bang,KHOP
+E7.4,giai ma LZW ra dung chuoi goc,ma hoa / giai ma,KHOP
+E7.4,thay tung ma bang chuoi trong tu dien,tra bang,KHOP

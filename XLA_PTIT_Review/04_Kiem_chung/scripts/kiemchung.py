@@ -166,6 +166,66 @@ for i in range(2):
     for j in range(3):
         v=96+sum(e2.get((i-a,j-b),0)*w for a,b,w in((0,1,7),(1,-1,3),(1,0,5),(1,1,1)))/16; dung&=abs(v-float(u[i][j]))<1e-9 and (255 if v>=127 else 0)==bb[i][j]; e2[i,j]=v-(255 if v>=127 else 0)
 ok("BS4","Floyd-Steinberg 2x3",dung,"day loi di / gom loi ve")
+# ---------- 8 de hoc ky I 2025-2026 ----------
+r1=lambda a:[[round(float(v),1) for v in r] for r in np.asarray(a)]
+def machuan(c,thutu):
+    """Cay Huffman: gop hai nut nho nhat; la va tan so lon dat ben trai (0). Tra ve bang ma."""
+    q=[(c[b],-i,(b,)) for i,b in enumerate(thutu)]; code={b:"" for b in thutu}; n=len(q)
+    while len(q)>1:
+        q.sort(); a,b=q[0],q[1]; q=q[2:]
+        u,v=sorted((a,b),key=lambda x:(len(x[2])>1,-x[0],-x[1]))
+        for s in u[2]: code[s]="0"+code[s]
+        for s in v[2]: code[s]="1"+code[s]
+        q.append((a[0]+b[0],-n,a[2]+b[2])); n+=1
+    return code
+for ma,I in(("E1.3",E13),("E3.3",E33),("E8.3",E83)):
+    bl=["".join(map(str,I[i:i+2,j:j+2].ravel())) for i in range(0,6,2) for j in range(0,20,2)]; c=Counter(bl)
+    tt=sorted(c,key=lambda b:(-c[b],bl.index(b))); ten={b:"ABCDEFGH"[i] for i,b in enumerate(tt)}; mc=machuan(c,tt); huf(ma,I,ten,{ten[b]:mc[b] for b in tt})
+# loc K cua de 1 cau 4: bien E = I*K, lam sac net S = I - E
+E_=nc("E1.4",E14,KLAP); S_=E14-E_; ok("E1.4","I - I*K = I * [0 -1 0; -1 5 -1; 0 -1 0]",eq(S_,nc("E1.4",E14,M("0 -1 0\n-1 5 -1\n0 -1 0"))),"hai cach tinh")
+K["E1.4"]=dict(I=L(E14),E=L(E_),S=L(S_),Sc=L(np.clip(S_,0,255)),A=L(abs(E_)))
+# hinh thai: them khung 0 rong 2 o de phep co buoc sau khong bi cat o mep
+def hte(ma,X,B):
+    ht(ma,X,B); P=np.pad(X,2); mo_,d=dan(co(P,B),B),dan(P,B); c=co(d,B)
+    ok(ma,"mo, dong tren khung mo rong",eq(mo_,nd.binary_opening(P,B)) and eq(c,nd.binary_closing(P,B)),"co roi dan, dan roi co / SciPy binary_opening, binary_closing")
+    u=cv2.morphologyEx(np.pad(X,6).astype(np.uint8),cv2.MORPH_CLOSE,B.astype(np.uint8)); ok(ma,"dong tren khung mo rong",eq(c,u[4:-4,4:-4]),"dan roi co / OpenCV morphologyEx")
+    ok(ma,"mo nam trong X, X nam trong dong; dong khong vuot khung goc",(mo_<=P).all() and (P<=c).all() and c.sum()==c[2:-2,2:-2].sum(),"tinh chat"); ok(ma,"doi ngau: dong X = bu cua mo bu X",eq(c[1:-1,1:-1],1-dan(co(np.pad(1-X,4,constant_values=1),B),B)[3:-3,3:-3]),"doi ngau")
+    K[ma].update(dongmr=L(c[2:-2,2:-2]),danmr=L(d[1:-1,1:-1])); ok(ma,"mo tren khung goc = mo tren khung mo rong",eq(K[ma]["mo"],mo_[2:-2,2:-2]),"hai quy uoc")
+ht("E2.3",E23,B23); hte("E3.4",E34,CROSS); hte("E6.4",E64,CROSS)
+# Otsu, dang lieu tren muc xam that
+lv=sorted(set(E24.ravel().tolist())); hv=[int((E24==g).sum()) for g in lv]; N=sum(hv); S0=sum(g*c for g,c in zip(lv,hv)); fr=[]; t=s=0
+for g,c in zip(lv,hv):
+    t+=c; s+=g*c; m_=F(s,t); f=F(t,N-t)*(m_-F(S0,N))**2 if t<N else None; A,B_=E24[E24<=g],E24[E24>g]
+    if t<N: ok("E2.4",f"sigma_W^2+sigma_B^2=sigma_T^2 tai g={g}",abs((A.var()*A.size+B_.var()*B_.size)/N+float(f)-E24.var())<1e-6,"phuong sai giua lop / noi lop")
+    fr.append((g,c,t,s,m_,f))
+bs=max((x for x in fr if x[5] is not None),key=lambda x:x[5])[0]; cvT,cvI=cv2.threshold(E24.astype(np.uint8),0,1,cv2.THRESH_BINARY+cv2.THRESH_OTSU); ok("E2.4","nguong Otsu = 90 va anh nhi phan",bs==90==int(cvT) and eq(cvI,(E24>90).astype(int)),"bang f(g) / OpenCV THRESH_OTSU")
+K["E2.4"]=dict(I=L(E24),lv=lv,h=hv,t=[x[2] for x in fr],s=[x[3] for x in fr],m=[round(float(x[4]),2) for x in fr],f=[None if x[5] is None else round(float(x[5]),2) for x in fr],best=bs,N=N,S=S0,mG=round(S0/N,2),nhi=L((E24>90).astype(int)))
+def isog(t0):
+    T_=F(t0); o=[]
+    while True:
+        a=[i for i,g in enumerate(lv) if g<=T_]; b=[i for i,g in enumerate(lv) if g>T_]; f=lambda z:(sum(hv[i] for i in z),sum(hv[i]*lv[i] for i in z)); (n1,s1),(n2,s2)=f(a),f(b); Tn=(F(s1,n1)+F(s2,n2))/2
+        ok("E5.3",f"t0={t0}, lan {len(o)+1}: hai trung binh",abs(E24[E24<=float(T_)].mean()-s1/n1)<1e-9 and abs(E24[E24>float(T_)].mean()-s2/n2)<1e-9,"bang h(g) / tinh tren tung pixel")
+        o.append(dict(T=round(float(T_),2),k=len(a)-1,n1=n1,s1=s1,m1=round(s1/n1,2),n2=n2,s2=s2,m2=round(s2/n2,2),Tn=round(float(Tn),2)))
+        if sum(g<=Tn for g in lv)==len(a): return o
+        T_=Tn
+K["E5.3"]=dict(I=L(E24),lv=lv,h=hv,**{f"b{t0}":isog(t0) for t0 in(100,90,128,64)}); print("dang lieu E5.3",{t0:[b["Tn"] for b in K["E5.3"][f"b{t0}"]] for t0 in(100,90,128,64)})
+# loc min, max, trung vi, trung binh voi vien 0
+P=np.pad(E43,1); a,b=loc(E43,lambda w:int(w.min())),loc(E43,lambda w:int(w.max())); ok("E4.3","loc min/max vien 0",eq(a,nd.minimum_filter(E43,3,mode="constant")) and eq(b,nd.maximum_filter(E43,3,mode="constant")),"cua so 3x3 / SciPy ndimage")
+ok("E4.3","min <= X <= max; vien ngoai cua min bang 0",(a<=E43).all() and (E43<=b).all() and a.sum()==a[1:-1,1:-1].sum(),"tinh chat"); ok("E4.3","max bang OpenCV dilate",eq(b,cv2.dilate(E43.astype(np.uint8),np.ones((3,3),np.uint8),borderType=cv2.BORDER_CONSTANT,borderValue=0)),"OpenCV dilate"); K["E4.3"]=dict(X=L(E43),mn=L(a),mx=L(b))
+Z=nc("E6.3",E63,np.ones((3,3),int)); md=loc(E63,lambda w:int(np.sort(w.ravel())[4])); ok("E6.3","trung vi 3x3 vien 0",eq(md,nd.median_filter(E63,3,mode="constant")),"sap xep / SciPy median_filter"); ok("E6.3","trung binh = tong/9",np.allclose(Z/9,cv2.blur(E63.astype(float),(3,3),borderType=cv2.BORDER_CONSTANT)),"tong 9 o / OpenCV blur")
+ok("E6.3","trung vi ben trong bang anh goc",eq(md[1:-1,1:-1],E63[1:-1,1:-1]),"so sanh"); K["E6.3"]=dict(I=L(E63),Z=L(Z),tb=L((2*Z+9)//18),med=L(md))
+# Sobel
+for ma,I in(("E5.4",E54),("E8.4",E84)):
+    K[ma],x,y=bien(ma,I,SX,SYd); g=np.sqrt(x*x+y*y); ok(ma,"I_G = sqrt(Ix^2+Iy^2)",np.allclose(g,np.hypot(cv2.filter2D(I.astype(float),-1,SX.astype(float),borderType=cv2.BORDER_CONSTANT),cv2.filter2D(I.astype(float),-1,SYd.astype(float),borderType=cv2.BORDER_CONSTANT))),"cong thuc / OpenCV"); K[ma].update(G=r1(g),G0=[[int(v+.5) for v in r] for r in g],mx=round(float(g.max()),1))
+    ng={"E5.4":150,"E8.4":500}[ma]; K[ma].update(T=ng,nhi=L((g>=ng).astype(int)))
+cb("E7.3",H73,6,cdf=True); cb("E7.3tb",H73,6)
+for ma,s,goc in(("E4.4",["".join(map(str,r[j:j+2])) for r in E44 for j in range(0,8,2)],["00","01","10","11"]),("E7.4",[str(v) for v in E74.ravel()],["#","1","2","3","4"])):
+    o,r=lzw_ma(s,goc); g,r2=lzw_giai(o,goc); ok(ma,"giai ma LZW ra dung chuoi goc",g==s,"ma hoa / giai ma"); j=lambda t:" ".join(t)
+    D={k:(v,) for k,v in enumerate(goc)}   # dung lai tu dien tu bang ma hoa roi thay nguoc tung ma
+    for w,c,m,n in r:
+        if c is not None: D[n]=w+(c,)
+    ok(ma,"thay tung ma bang chuoi trong tu dien",[x for m in o for x in D[m]]==s,"tra bang")
+    K[ma]=dict(s=s,o=o,ma=[[j(w),c or "hết",str(m),j(w+(c,)) if c else "–",str(n) if n else "–"] for w,c,m,n in r],giai=[[str(c),j(e),"–" if n is None else j(w),"–" if n is None else str(n),d] for c,e,n,w,d in r2],sotd=len(D)); print("LZW",ma,o,"muc cuoi",len(D)-1)
 # ---------- doi chieu tung o voi dap an in trong ngan hang ----------
 sai=[]
 for k,v in NH.items():

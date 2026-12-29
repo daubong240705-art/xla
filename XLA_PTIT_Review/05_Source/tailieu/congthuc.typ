@@ -21,11 +21,12 @@
  "Prewitt", [$H_x = mat(delim: "[", -1,0,1;-1,0,1;-1,0,1) quad H_y = mat(delim: "[", -1,-1,-1;0,0,0;1,1,1)$], [Đề có thể đảo dấu: dùng đúng mặt nạ đề cho],
  "Sobel", [$H_x = mat(delim: "[", -1,0,1;-2,0,2;-1,0,1) quad H_y = mat(delim: "[", -1,-2,-1;0,0,0;1,2,1)$], [Trọng số 1–2–1],
  "Laplace", [$mat(delim: "[", 0,-1,0;-1,4,-1;0,-1,0) quad mat(delim: "[", -1,-1,-1;-1,8,-1;-1,-1,-1)$], [$4I - sum_"4 hàng xóm"$; $9I - sum_"cả cửa sổ"$],
+ "Làm sắc nét", $S = I - E "(tâm âm)", quad S = I + E "(tâm dương)"$, [$E$: ảnh sau Laplace. Cắt $S$ về $[0;L-1]$],
  "Độ lớn gradient", $G = sqrt(I_x^2 + I_y^2) quad "hoặc" quad |I_x|+|I_y|$, [Theo yêu cầu của đề; hướng $theta = arctan(I_y\/I_x)$, bằng $90°$ khi $I_x=0$],
  "Lọc trung bình", $I' = 1/9 sum I, quad I' = 1/16 sum mat(delim: "[", 1,2,1;2,4,2;1,2,1) dot I$, [Chia cho tổng trọng số, kể cả ở mép khi thêm viền 0],
  "Trung vị", [phần tử thứ $(n+1)\/2$ của dãy tăng dần], [Cửa sổ $3 times 3$: phần tử thứ 5],
  [*$k$ gần nhất*], $I' = cases(I & "nếu" |I - A V| <= theta, A V quad & "nếu ngược lại")$, [$A V$: trung bình $k$ giá trị gần tâm nhất],
- "Min, max", $Y_min <= X <= Y_max$, [Đề 4, 5: lặp pixel ở rìa],
+ "Min, max", $Y_min <= X <= Y_max$, [Đề 2024–2025: lặp pixel ở rìa. Đề 2025–2026: viền 0, khi đó vòng ngoài của $Y_min$ bằng 0],
  "Gauss", $G_sigma (x,y) = 1/(2 pi sigma^2) e^(-(x^2+y^2)\/(2 sigma^2))$, [Bước 1 của Canny; $sigma$ lớn thì mịn hơn, mất chi tiết hơn],
  "Mô hình nhiễu", $g(x,y) = h(x,y) * f(x,y) + eta(x,y)$, [$h$: hàm biến dạng; $eta$: nhiễu])
 = 4. Phân ngưỡng, phân vùng
@@ -38,7 +39,7 @@
 = 5. Hình thái học
 #b("Co", $X minus.o B = {p | B_p subset.eq X}$, [Vừa khít. $X minus.o B subset.eq X$ nếu gốc thuộc $B$],
  "Dãn", $X plus.o B = {p | B_p inter X != emptyset}$, [Chạm là được. Sách quốc tế dùng $B$ phản xạ; giống nhau khi $B$ đối xứng],
- "Mở, đóng", $X compose B = (X minus.o B) plus.o B, quad X bullet B = (X plus.o B) minus.o B$, [Mở: bỏ chi tiết nhỏ. Đóng: lấp khe, lỗ nhỏ],
+ "Mở, đóng", $X compose B = (X minus.o B) plus.o B, quad X bullet B = (X plus.o B) minus.o B$, [Mở: bỏ chi tiết nhỏ. Đóng: lấp khe, lỗ nhỏ; giữ phần dãn tràn ra ngoài khung rồi mới co],
  "Tách biên", $beta(A) = A - (A minus.o B)$, [Biên trong],
  "Làm đầy vùng", $X_k = (X_(k-1) plus.o S) inter A^c, quad A' = A union X_k$, [$X_0$: một điểm trong lỗ. Dừng khi $X_k = X_(k-1)$])
 = 6. Nén ảnh
@@ -46,7 +47,7 @@
  "Tỉ số nén", $"CR" = "số bit trước"/"số bit sau"$, [Khối $2 times 2$ ảnh nhị phân: 4 bit mỗi khối],
  "LZW, mã hoá", [$w c$ có trong từ điển: $w <- w c$; \ không có: phát mã($w$), thêm $w c$, $w <- c$], [Cuối dữ liệu phải phát mã của $w$ còn lại],
  "LZW, giải mã", [xuất $e$; thêm $w + e[0]$; $w <- e$], [Mã chưa có trong từ điển: $e = w + w[0]$],
- "RLC", [AAAAABBBC → 5A3B1C], [Phình ra khi các loạt ngắn],
+ "RLC", [AAAAABBBC → 5A3B1C], [Phình ra khi độ dài loạt trung bình $< 1 + c\/b$ ($c$ bit độ dài, $b$ bit giá trị)],
  "DCT, JPEG", [$F = T I T', quad F_Q (u,v) = rd(F(u,v)\/Q(u,v))$ \ $"Diff" = "DC"_i - "DC"_(i-1)$], [Mất mát ở lượng tử hoá. Bài mẫu tr.75–76 *cắt bỏ phần lẻ* thay vì làm tròn])
 = 7. Nửa cường độ và học máy
 #b("Khuếch tán lỗi 1 chiều", $u = I - e_"trước", quad b = cases(0 & "nếu" u < 127, 255 quad & "nếu" u >= 127), quad e = b - u$, [$e = 0$ ở đầu mỗi dòng (quy ước ngân hàng)],

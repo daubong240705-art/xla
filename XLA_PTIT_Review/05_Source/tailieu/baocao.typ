@@ -6,8 +6,8 @@
 #let trai = (x, y) => if x > 0 and y > 0 { left + horizon } else { center + horizon }
 = 1. Kết quả tóm tắt
 #bang((1.5fr, auto, 2fr), ("Hạng mục", "Số lượng", "Ghi chú"), can: (x, y) => if x != 1 and y > 0 { left + horizon } else { center + horizon },
- [Trang nguồn đã đọc], "132/132", [120 trang ngân hàng (bản quét, xem từng ảnh trang) và 12 trang đề. Trang 4 và 60 của ngân hàng để trống],
- [Câu hỏi không trùng], str(nguon.len()), [48 câu đánh số, 7 bài mẫu, 24 câu đề thi; #tinh câu tính, #(nguon.len() - tinh) câu lý thuyết],
+ [Trang nguồn đã đọc], "148/148", [120 trang ngân hàng (bản quét, xem từng ảnh trang), 12 trang đề 2024–2025 và 16 trang đề 2025–2026. Trang 4 và 60 của ngân hàng để trống],
+ [Câu hỏi không trùng], str(nguon.len()), [48 câu đánh số, 7 bài mẫu, 56 câu đề thi; #tinh câu tính, #(nguon.len() - tinh) câu lý thuyết],
  [Bài bổ sung tự soạn], str(DM.len() - nguon.len()), [Ghi rõ “bài bổ sung”],
  [Phép kiểm bằng chương trình], str(K.nlog), [Tất cả khớp ở lần chạy cuối; danh sách trong `Nhat_ky_kiem_chung.csv`],
  [Ma trận in được dò từng ô], str(K.nsoat), [#K.nkhop ma trận đúng hoàn toàn, #(K.nsoat - K.nkhop) ma trận có lỗi],
@@ -17,6 +17,7 @@
 #bang((auto, 1.4fr, 1.6fr), ("Dạng", "Cách 1 và cách 2", "Kiểm tra thêm"), can: trai,
  [Nhân chập], [Viết theo định nghĩa; OpenCV `filter2D`, SciPy `correlate2d`], [Xoay mặt nạ 180° chỉ đổi dấu $I_x, I_y$],
  [Lọc min, max, trung vị], [Quét cửa sổ; SciPy `ndimage`], [$Y_min <= X <= Y_max$],
+ [Mở, đóng], [Co rồi dãn, dãn rồi co; SciPy, OpenCV `morphologyEx`], [Tính bao hàm; đối ngẫu với phần bù],
  [Tần suất, cân bằng], [Lập bảng; đếm lại trên ảnh kết quả], [Tổng $h$, $f$ không giảm],
  [Otsu], [$f(g)$ của ngân hàng; phương sai giữa lớp tính từ từng điểm ảnh], [Cực đại phương sai giữa lớp trùng cực tiểu phương sai trong lớp],
  [Isodata, đẳng liệu], [Từ bảng $h(g)$; trung bình tính trên từng điểm ảnh], [Thử mọi $t_0$ để tìm các điểm dừng],
@@ -39,13 +40,19 @@
  [Hướng gradient, HSV], [Thiếu trường hợp mẫu số bằng 0], [Ghi rõ $I_x = 0$, $max = 0$, $Delta = 0$],
  [Lý thuyết], [Khẳng định quá mạnh về $k$ gần nhất, Hopfield, thứ tự hai bộ lọc, ảnh biên], [Diễn đạt lại đúng phạm vi])
 *Lượt soát thứ ba.* Codex tính lại 555 kết quả trong các dòng phép tính chi tiết của chuyên đề 02–06. Sáu mục bị báo lệch là do trích chữ từ PDF thiếu số; trang in đúng. Phạm vi chi tiết: `codex/luot3_soat.md`.
+*Bộ đề 2025–2026.* Codex tự đọc ảnh 16 trang đề và tự giải 16 câu tính, không xem lời giải này. So 65 mục (dữ liệu ảnh, ma trận kết quả, tần số, dãy mã, ngưỡng): *khớp cả 65*. Chạy lại bằng `scripts/socodex2025.py`; ghi chú của Codex ở `codex/de2025_ghichu.md`.
 = 3. Lỗi và điểm chưa rõ trong đề bài
-Dữ liệu đề *không bị sửa*. Bảng ghi cách hiểu đã dùng.
+Dữ liệu đề *không bị sửa*. Bảng ghi cách hiểu đã dùng. “25Đ4” là đề 4 năm học 2025–2026.
 #bang((auto, 1.4fr, 1.6fr), ("Vị trí", "Vấn đề", "Cách xử lý"), can: trai,
  [Đề 3 câu 2 (tr.5)], [Ảnh $64 times 64 = 4096$ điểm nhưng $sum n_k = 4000$], [Dùng $n = 4000$; tính lại với 4096 cho cùng kết quả],
  [Đề 5 câu 4 (tr.10)], [Ô (2,1) của $H_z$ chỉ in dấu “–”], [Hiểu là $-1$ theo tính đối xứng của mặt nạ Laplace],
  [Đề 6 câu 3 (tr.11)], [“8 cấp xám” nhưng ảnh có giá trị 8 và 9], [Giữ nguyên ảnh, ảnh kết quả dùng $L = 8$, nêu nhận xét],
  [Đề 1 câu 4 (tr.2)], [Ghi “ảnh trên” nhưng ảnh in ở dưới], [Dùng ảnh duy nhất có trong câu],
+ [25Đ4 câu 4 (tr.8)], [Ghi “ảnh trên” nhưng ảnh nhị phân in ở dưới], [Dùng ảnh nhị phân $4 times 8$ của chính câu này],
+ [25Đ5 câu 3 (tr.9)], [Không cho $t_0$; $t_0 = 100$ hoặc 128 dừng ở 97,64, còn $t_0 = 64$ dừng ở 86,89], [Dùng $t_0 = 100$ (giữa dải mức xám), nêu cả trường hợp kia],
+ [25Đ3, 25Đ6 câu 4 (tr.6, 12)], [Không nói cách xử lý phần dãn tràn ra ngoài ảnh], [Giữ phần tràn rồi mới co; ghi kết quả nếu cắt khung],
+ [25Đ2 câu 3 (tr.3)], [$B$ không đối xứng, không nói có phản xạ khi dãn không], [Đặt thẳng $B$ như ngân hàng; ghi cả kết quả có phản xạ],
+ [25Đ5, 25Đ8 câu 4 (tr.10, 16)], [Không nói công thức kết hợp $I_G$], [Dùng căn bậc hai; ghi cả $|I_x| + |I_y|$],
  [Câu 4.9 (tr.33–34)], [“giá trị từ 0 đến 2” cho 4 ký hiệu; in “LWZ”], [Hiểu là 0 đến 3; LZW],
  [Câu 4.3, 4.4], [Ảnh thứ hai cũng ghi là $I_1$], [Gọi là $I_2$],
  [Tr.112], [Bản lặp của 4.4 ghi nhãn “4.3”], [So dữ liệu để xác định đúng câu],
@@ -82,16 +89,16 @@ Mẫu lỗi lớn nhất nằm ở câu 4.4: ma trận $I_y$ của ảnh thứ h
 = 5. Số phép kiểm theo từng câu tính toán
 #{
   let d = (:)
-  for r in K.log { let m = r.at(0); let k = if m == "otsu-nhieu" { "Đ5C2" } else { let x = m.match(regex("^(BS\\d|[DP]?\\d(\\.\\d+)?)")).text; if x.starts-with("D") { "Đ" + x.slice(1).replace(".", "C") } else if x.starts-with("P") { "Mẫu " + x.slice(1) } else { x } }; d.insert(k, d.at(k, default: 0) + r.at(1)) }
+  for r in K.log { let m = r.at(0); let k = if m == "otsu-nhieu" { "Đ5C2" } else { let x = m.match(regex("^(BS\\d|[DPE]?\\d(\\.\\d+)?)")).text; if x.starts-with("D") { "Đ" + x.slice(1).replace(".", "C") } else if x.starts-with("E") { "25Đ" + x.slice(1).replace(".", "C") } else if x.starts-with("P") { "Mẫu " + x.slice(1) } else { x } }; d.insert(k, d.at(k, default: 0) + r.at(1)) }
   assert(d.values().sum() == K.nlog)
   let o = d.pairs().sorted(key: p => p.at(0))
   set text(size: 9pt)
-  align(center, table(columns: 12, stroke: .5pt + luma(110), inset: 3.5pt, align: center, ..o.map(p => [#p.at(0): *#p.at(1)*])))
+  align(center, table(columns: 10, stroke: .5pt + luma(110), inset: 3.5pt, align: center, ..o.map(p => [#p.at(0): *#p.at(1)*])))
 }
 “Mẫu 1–7” là các bài giải mẫu không đánh số ở tr.67–76.
 = 6. Giới hạn
 - Chưa tìm được giáo trình hoặc thang điểm chính thức của PTIT cho môn này. Quy ước tính theo ngân hàng; điểm thành phần là *đề xuất tham khảo*.
 - Sách của Gonzalez–Woods và Pratt chưa truy cập được bản đầy đủ nên không trích số trang.
-- Văn bản luật (trừ Điều 32 Bộ luật Dân sự 2015) và các vụ việc nêu ở câu 1 lấy từ tóm tắt kết quả tìm kiếm, chưa đọc toàn văn.
+- Đã đọc trích nguyên văn Điều 32 Bộ luật Dân sự 2015 và Điều 32 Luật Bảo vệ dữ liệu cá nhân 2025, cùng hai bài phân tích luật. Các văn bản khác và các vụ việc nêu ở câu 1 lấy từ tóm tắt kết quả tìm kiếm, chưa đọc toàn văn.
 - Câu lý thuyết có thể có cách chấm khác theo bài giảng trên lớp, nhất là câu “bước quan trọng nhất của Canny” và câu “các giai đoạn xử lý ảnh”.
 - Trang quét có vài chỗ mờ do dấu chìm (tr.61–82). Các ô này được suy lại bằng phép tính và so với bản lặp nếu có.

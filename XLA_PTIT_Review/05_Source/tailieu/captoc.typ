@@ -12,7 +12,7 @@
 #o("Nhân chập", [Không xoay mặt nạ, viền 0 (trừ khi đề nói khác). \ Prewitt: tổng cột phải − tổng cột trái. Sobel: trọng số 1–2–1. \ Laplace 4: $4I - sum_4$. Laplace 8: $9I - sum_9$. \ Kết hợp đúng như đề: $sqrt(I_x^2+I_y^2)$ hoặc $|I_x|+|I_y|$.])
 #o("Lọc min, max, trung vị", [Lặp pixel rìa nếu đề yêu cầu. $Y_min <= X <= Y_max$. Min làm tối; max làm sáng. Trung vị $3 times 3$: phần tử thứ 5.])
 #colbreak()
-#o("Co, dãn", [Co: mọi ô 1 của $B$ nằm trên ô 1 của $X$. \ Dãn: chạm một ô là đủ. \ Gốc ở tâm, ngoài ảnh là 0. Kiểm $X_1 subset.eq X subset.eq X_2$.])
+#o("Co, dãn", [Co: mọi ô 1 của $B$ nằm trên ô 1 của $X$. \ Dãn: chạm một ô là đủ. \ Gốc ở tâm, ngoài ảnh là 0. Kiểm $X_1 subset.eq X subset.eq X_2$. \ *Mở*: co rồi dãn. *Đóng*: dãn rồi co.])
 #o("LZW", [Có $w c$ thì nối. Chưa có thì *phát mã $w$, thêm $w c$, đặt $w = c$*. Hết dữ liệu: phát mã $w$. \ Giải mã gặp mã lạ: $e = w + w[0]$.])
 #o("Huffman", [Gộp hai nút nhỏ nhất; trái 0, phải 1. Số bit $= sum n l$ = tổng nút trong. Tỉ số nén = trước / sau.])
 #o("Canny", [Gauss → gradient → triệt không cực đại → ngưỡng kép → nối biên. Quan trọng nhất: *làm mịn*, vì đạo hàm nhạy nhiễu và lỗi đầu lan xuống sau.])
@@ -25,7 +25,7 @@
 = Chiến thuật 90 phút
 #bang((auto, 1fr), ("Phút", "Việc"), can: (x, y) => if x == 1 and y > 0 { left + horizon } else { center + horizon },
  "0–5", [Đọc cả đề. Gạch chân quy ước biên, số cấp xám, động từ (“tính”, “so sánh”, “tại sao”). Ghi dữ kiện lạ],
- "5–50", [Hai câu tính (7 điểm ở 5 trong 6 đề): câu quen trước. Viết công thức, 2–3 phép tính mẫu, rồi mới ghi ma trận],
+ "5–50", [Hai câu tính (7 điểm ở 13 trong 14 đề): câu quen trước. Viết công thức, 2–3 phép tính mẫu, rồi mới ghi ma trận],
  "50–72", [Câu lý thuyết 2 điểm (khoảng 12–14 phút), câu 1 (7–8 phút)],
  "72–82", [Kiểm tổng, đối xứng, bao hàm, giải mã ngược],
  "82–90", [Dự phòng: bổ sung nhận xét, kết luận])]

@@ -41,5 +41,5 @@
  [Không ghi $t_0$: ở Đề 4, $t_0=3$ cho $T=3$ nhưng $t_0=2$ cho $T=2$.])
 #tomtat([#ct[$ f(g) = t(g)/(m n - t(g)) [m(g)-m(G-1)]^2; quad t_(i+1) = (m_1+m_2)/2; quad T = "maxp" - (a - "maxp") $]],
  [Tính $m n$, $S$ → bảng $h, t, sum, m$ → dùng chung cho mọi thuật toán → ghi kết luận $T$ và hai lớp.],
- [A, B, C đều quan trọng.], [Đề 2 câu 3 và 4; Đề 4 câu 4; Đề 6 câu 4; Đề 5 câu 2. Đây là chuyên đề có tổng điểm lớn nhất trong 6 đề.],
+ [A, B, C đều quan trọng.], [Đề 2 câu 3 và 4; Đề 4 câu 4; Đề 6 câu 4; Đề 5 câu 2. Đề 2025–2026: Đề 2 câu 4, Đề 5 câu 3, Đề 8 câu 2. Có mặt trong 7/14 đề.],
  ([Kiểm $t(G-1) = m n$ và $s_1 + s_2 = S$.], [Đã ghi $t_0$ và điều kiện dừng.], [Giữ 3 chữ số thập phân khi so $f(g)$.], [Kết luận rõ lớp 1, lớp 2.]))

@@ -39,4 +39,4 @@
   for c in cl { block(above: .45em, below: .45em, grid(columns: (1.3em, 1fr), box(width: .75em, height: .75em, stroke: .7pt), c)) }
   })
 }
-#let CD = "Tài liệu ôn thi Xử lý ảnh – PTIT. Đề bài lấy từ ngân hàng câu hỏi và 6 đề thi 2024"
+#let CD = "Tài liệu ôn thi Xử lý ảnh – PTIT. Đề bài lấy từ ngân hàng câu hỏi và 14 đề thi 2024–2026"
